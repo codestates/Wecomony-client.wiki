@@ -4,7 +4,7 @@ Role :family_man_man_boy_boy:
 - **Server**: 박준석, 유재우
 ***
 <details>
-<summary>박준석</summary>
+<summary>박준석</summary>  
 </details>
 <details>
 <summary>유재우</summary>
