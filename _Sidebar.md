@@ -1,5 +1,5 @@
-## Home
+- ## Home
 
-## Team
+- ## Team
 
-## Project
+- ## Project
