@@ -14,3 +14,15 @@
 ***
 ## Members
 [![](https://img.shields.io/badge/GitHub-wnstjr0317-blue?logo=Github&logoColor=white&style=for-the-badge&link=https://github.com/wnstjr0317)](https://github.com/wnstjr0317) [![](https://img.shields.io/badge/GitHub-yuJaeWoo-blue?logo=Github&logoColor=white&style=for-the-badge&link=https://github.com/yuJaeWoo)](https://github.com/yuJaeWoo) [![](https://img.shields.io/badge/GitHub-ning1315-Green?logo=Github&logoColor=white&style=for-the-badge&link=https://github.com/ning1315)](https://github.com/ning1315) [![](https://img.shields.io/badge/GitHub-Yongho5580-Green?logo=Github&logoColor=white&style=for-the-badge&link=https://github.com/Yongho5580)](https://github.com/Yongho5580)
+***
+## Tech-Stack
+### FRONT
+![](https://img.shields.io/badge/FRONT-REACT-00AEFF?style=for-the-badge&logo=React)</br>
+![](https://img.shields.io/badge/FRONT-REACTHOOKS-00AEFF?style=for-the-badge&logo=React)</br>
+![](https://img.shields.io/badge/FRONT-REDUX-darkviolet?style=for-the-badge&logo=Redux)</br>
+![](https://img.shields.io/badge/FRONT-REDUXTHUNK-darkviolet?style=for-the-badge&logo=Redux)
+### BACK
+![](https://img.shields.io/badge/BACK-NODEJS-339933?style=for-the-badge&logo=Node.js)</br>
+![](https://img.shields.io/badge/BACK-MySQL-4479A1?style=for-the-badge&logo=MySQL)</br>
+![](https://img.shields.io/badge/BACK-SEQUELIZE-3178C6?style=for-the-badge&logo=CodeSandbox)</br>
+![](https://img.shields.io/badge/BACK-AWS-FF9900?style=for-the-badge&logo=Amazon)
