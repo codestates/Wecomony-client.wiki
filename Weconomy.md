@@ -13,3 +13,5 @@
 제테크의 첫걸음! **Weconomy**와 함께 시작해보세요!
 ***
 ## Members
+![](https://img.shields.io/badge/GitHub-wnstjr0317-blue?logo=Github&logoColor=white&logoWidth=20&style=for-the-badge&link=https://github.com/wnstjr0317) ![](https://img.shields.io/badge/GitHub-yuJaeWoo-blue?logo=Github&logoColor=white&logoWidth=20&style=for-the-badge&link=https://github.com/yuJaeWoo) ![](https://img.shields.io/badge/GitHub-ning1315-Green?logo=Github&logoColor=white&logoWidth=20&style=for-the-badge&link=https://github.com/ning1315) ![](https://img.shields.io/badge/GitHub-Yongho5580-Green?logo=Github&logoColor=white&logoWidth=20&style=for-the-badge&link=https://github.com/Yongho5580)
+
