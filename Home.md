@@ -18,9 +18,11 @@
 ## Tech-Stack
 ### FRONT
 ![](https://img.shields.io/badge/FRONT-REACT-00AEFF?style=for-the-badge&logo=React)</br>
-![](https://img.shields.io/badge/FRONT-REACTHOOKS-00AEFF?style=for-the-badge&logo=React)</br>
+![](https://img.shields.io/badge/FRONT-Typescript-blue?style=for-the-badge&logo=typescript)</br>
 ![](https://img.shields.io/badge/FRONT-REDUX-darkviolet?style=for-the-badge&logo=Redux)</br>
-![](https://img.shields.io/badge/FRONT-REDUXTHUNK-darkviolet?style=for-the-badge&logo=Redux)
+![](https://img.shields.io/badge/FRONT-REDUXTHUNK-darkviolet?style=for-the-badge&logo=Redux)</br>
+![](https://img.shields.io/badge/FRONT-GraphQL-E10098?style=for-the-badge&logo=graphql)</br>
+![](https://img.shields.io/badge/FRONT-SASS-hotpink?style=for-the-badge&logo=sass)
 ### BACK
 ![](https://img.shields.io/badge/BACK-NODEJS-339933?style=for-the-badge&logo=Node.js)</br>
 ![](https://img.shields.io/badge/BACK-MySQL-4479A1?style=for-the-badge&logo=MySQL)</br>
