@@ -3,7 +3,7 @@
 
 - ## Team : 센치한 형제들
   - [Members](https://github.com/codestates/Wecomony-client/wiki/Members)
-  - [Team Rule](https://github.com/codestates/Wecomony-client/wiki/TeamRule)
+  - [Team Rule](https://github.com/codestates/Wecomony-client/wiki/Team-Rule)
 - ## Service Requirements
   - [Requirements](https://github.com/codestates/Wecomony-client/wiki/Requirement)
   - [Stacks](https://github.com/codestates/Wecomony-client/wiki/Stacks)
