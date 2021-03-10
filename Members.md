@@ -5,6 +5,7 @@ Role :family_man_man_boy_boy:
 ***
 <details>
 <summary>박준석</summary>
+- 하이
 </details>
 <details>
 <summary>유재우</summary>
@@ -15,4 +16,5 @@ Role :family_man_man_boy_boy:
 <details>
 <summary>김용호</summary>
 </details>
+
 ***
