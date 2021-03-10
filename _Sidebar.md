@@ -2,6 +2,6 @@
   - [Home](https://github.com/codestates/Wecomony-client/wiki)
 
 - ## Team
-  - [Members]()
-  - [Team Rule]()
+  - [Members](https://github.com/codestates/Wecomony-client/wiki/Members)
+  - [Team Rule](https://github.com/codestates/Wecomony-client/wiki/TeamRule)
 - ## Project
