@@ -27,4 +27,5 @@
 ![](https://img.shields.io/badge/BACK-NODEJS-339933?style=for-the-badge&logo=Node.js)</br>
 ![](https://img.shields.io/badge/BACK-MySQL-4479A1?style=for-the-badge&logo=MySQL)</br>
 ![](https://img.shields.io/badge/BACK-SEQUELIZE-3178C6?style=for-the-badge&logo=CodeSandbox)</br>
+![](https://img.shields.io/badge/BACK-Express-b8b8b?style=for-the-badge&logo=express)</br>
 ![](https://img.shields.io/badge/BACK-AWS-FF9900?style=for-the-badge&logo=Amazon)
