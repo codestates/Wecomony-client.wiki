@@ -30,3 +30,6 @@
 ![](https://img.shields.io/badge/BACK-Express-b8b8b?style=for-the-badge&logo=express)</br>
 ![](https://img.shields.io/badge/BACK-GraphQL-E10098?style=for-the-badge&logo=graphql)</br>
 ![](https://img.shields.io/badge/BACK-AWS-FF9900?style=for-the-badge&logo=Amazon)
+
+### Stacks-Diagram
+![](https://ifh.cc/g/0mTWWn.jpg)
