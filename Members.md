@@ -6,12 +6,6 @@ Role :family_man_man_boy_boy:
 <details>
 <summary>박준석</summary>
 
-![](https://img.shields.io/badge/SenchBro-TeamLeader-brightgreen)<br>
-![](https://img.shields.io/badge/Position-bakcend-9cf?style=for-the-badge&logo=appveyor)
-|POSITION 🚩 |STACK 🏁 |
-|:--:|:--:|
-|**Back-End**|``Javascript``, ``Node.js``, ``Express.js``, ``GraphQL``,``Sequelize``,``MySQL``,``AWS``|
-
 ![](https://img.shields.io/badge/SenchBro-TeamLeader-brightgreen)
 ![](https://img.shields.io/badge/Position-bakcend-9cf?style=for-the-badge&logo=appveyor)
 |POSITION 🚩 |STACK 🏁 |
