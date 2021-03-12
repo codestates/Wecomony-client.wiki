@@ -17,13 +17,16 @@
 - Landing page 컨텐츠 설계
 
 ### Server
-- 
+- graphql-Express 서버 설계
+
+- MySQL을 이용한 DB 설계 및 구축
+
+- Schema 도식화 및 설계
 
 ### Deploy
-- 게시판페이지 컴포넌트 제작
-- 작성 컴포넌트 제작
-- 게시글 작성기능 구현
-- 전반적인 CSS 디자인 구현
+- EC2, CloudFront, ELB, Route53, RDS 배포 (AWS)
+
+- Docker, Travis CI, Elastic Beanstalk 연동을 하려했으나 실패함(경험은 확실히 함)
 
 </details>
 <details>
