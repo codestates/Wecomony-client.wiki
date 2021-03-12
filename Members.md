@@ -35,34 +35,28 @@ Role :family_man_man_boy_boy:
 <summary>유재우</summary>
 
 ![](https://img.shields.io/badge/Position-bakcend-9cf?style=for-the-badge&logo=appveyor) 
-<summary>유재우 [ MEMBER ]</summary>
 <div markdown="1">
 <br>
 
 
 |POSITION 🏳️ |STACK 🏴‍☠️ |
 |:--:|:--:|
-|**Back-End**|``Express``, ``JWT``, ``MySQL``, ``Node.js``|
+|**Back-End**|``Express``, ``JWT``, ``MySQL``, ``Node.js``,``graphQl``,``AWS``|
 
-- MySQL 및 Sequelize 를 이용한 DB 설계 및 구축
+- MySQL을 이용한 DB 설계 및 구축
 
 - Schema 도식화 및 설계
+
+- RESTful API 추가
  
-- Express 서버 설계
+- graphql-Express 서버 설계
+
+- sequelize-graphql-schema 미들웨어를 통한 graphiQL 접근
 
 - S3, EC2, CloudFront, ELB, Route53, RDS 배포 (AWS)
 
-- 게시글 작성 / 수정 / 삭제 기능 구현
+- Docker, Travis CI, Elastic Beanstalk 연동을 하려했으나 실패함(경험은 확실히 함)
 
-- RIOT API 요청을 이용한 유저 랭크 정보 가져오는 기능 구현
-
-- 댓글 / 게시글 리스트 가져오는 기능 구현
-
-- 댓글 작성 / 삭제 기능 구현
-
-- 로그인 / 로그아웃 기능 구현
-
-- Token 기능 구현
 
 </div>
 </details>
