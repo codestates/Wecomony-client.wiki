@@ -34,29 +34,38 @@ Role :family_man_man_boy_boy:
 <summary>유재우</summary>
 
 ![](https://img.shields.io/badge/Position-bakcend-9cf?style=for-the-badge&logo=appveyor) 
-|POSITION 🚩 |STACK 🏁 |
+<summary>유재우 [ MEMBER ]</summary>
+<div markdown="1">
+<br>
+
+
+|POSITION 🏳️ |STACK 🏴‍☠️ |
 |:--:|:--:|
-|**Front-End**|``React``, ``React-Hooks``, ``Redux``, ``Module-CSS``|
+|**Back-End**|``Express``, ``JWT``, ``MySQL``, ``Node.js``|
 
--Main Page
-- 전반적인 CSS 디자인 구현
+- MySQL 및 Sequelize 를 이용한 DB 설계 및 구축
 
--Content Page (클라이언트)
-- 게시판페이지 컴포넌트 제작
-- 작성 컴포넌트 제작
-- 게시글 작성기능 구현
-- 전반적인 CSS 디자인 구현
+- Schema 도식화 및 설계
+ 
+- Express 서버 설계
 
--Nav
-- 메뉴바 CSS액션 구현
+- S3, EC2, CloudFront, ELB, Route53, RDS 배포 (AWS)
 
--Router
+- 게시글 작성 / 수정 / 삭제 기능 구현
 
-- React-router 적용
-각 페이지, 각 게시물 별 라우터 분기 처리
+- RIOT API 요청을 이용한 유저 랭크 정보 가져오는 기능 구현
 
--전반적인 페이지 UI디자인 및 CSS디자인 작업
+- 댓글 / 게시글 리스트 가져오는 기능 구현
+
+- 댓글 작성 / 삭제 기능 구현
+
+- 로그인 / 로그아웃 기능 구현
+
+- Token 기능 구현
+
+</div>
 </details>
+
 <details>
 <summary>이상철</summary>
 
