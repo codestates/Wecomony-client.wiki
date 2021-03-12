@@ -39,9 +39,13 @@
 |**Back-End**|``Express.js``, ``JWT``, ``MySQL``, ``Node.js``,``GraphQL``,``AWS``|
 
 ### Server
+- 서버 개발환경 셋팅
+
 - MySQL을 이용한 DB 설계 및 구축
 
 - Schema 도식화 및 설계
+
+- Schema를 바탕으로 Sequelize를 이용해 작성
 
 - RESTful API 추가
  
