@@ -51,8 +51,6 @@ Role :family_man_man_boy_boy:
  
 - graphql-Express 서버 설계
 
-- sequelize-graphql-schema 미들웨어를 통한 graphiQL 접근
-
 - S3, EC2, CloudFront, ELB, Route53, RDS 배포 (AWS)
 
 - Docker, Travis CI, Elastic Beanstalk 연동을 하려했으나 실패함(경험은 확실히 함)
