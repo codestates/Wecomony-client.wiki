@@ -6,7 +6,6 @@
   - [Team Rule](https://github.com/codestates/Wecomony-client/wiki/Team-Rule)
 - ## Service Requirements
   - [Requirements](https://github.com/codestates/Wecomony-client/wiki/Requirement)
-  - [Stacks](https://github.com/codestates/Wecomony-client/wiki/Stacks)
   - [Flow Chart](https://github.com/codestates/Wecomony-client/wiki/Flow-Chart)
   - [Wire Frame](https://github.com/codestates/Wecomony-client/wiki/Wireframe)
   - [UX & UI](https://github.com/codestates/Wecomony-client/wiki/UX-&-UI)
