@@ -66,6 +66,7 @@
 
 <details>
 <summary>이상철</summary>
+
 ![](https://img.shields.io/badge/SenchBro-TeamMember-brightgreen)
 ![](https://img.shields.io/badge/Position-frontend-9cf?style=for-the-badge&logo=appveyor) 
 |POSITION 🚩 |STACK 🏁 |
@@ -93,6 +94,7 @@
 </details>
 <details>
 <summary>김용호</summary>
+
 ![](https://img.shields.io/badge/SenchBro-TeamMember-brightgreen)
 ![](https://img.shields.io/badge/Position-frontend-9cf?style=for-the-badge&logo=appveyor) 
 |POSITION 🚩 |STACK 🏁 |
