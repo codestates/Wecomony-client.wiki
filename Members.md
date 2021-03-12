@@ -13,7 +13,8 @@ Role :family_man_man_boy_boy:
 |**Back-End**|``Javascript``, ``Node.js``, ``Express.js``, ``GraphQL``,``Sequelize``,``MySQL``,``AWS``|
 
 ### Basic
-- 전반적인 페이지 UI디자인
+- Miro를 이용한 화면 설계
+- Landing page 컨텐츠 설계
 
 ### Server
 - 
