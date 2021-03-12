@@ -10,7 +10,7 @@ Role :family_man_man_boy_boy:
 ![](https://img.shields.io/badge/Position-bakcend-9cf?style=for-the-badge&logo=appveyor)
 |POSITION 🚩 |STACK 🏁 |
 |:--:|:--:|
-|**Front-End**|``React``, ``React-Hooks``, ``Redux``, ``Module-CSS``|
+|**Back-End**|``Javascript``, ``Node.js``, ``Express.js``, ``GraphQL``,``Sequelize``,``MySQL``|
 
 -Main Page
 - 전반적인 CSS 디자인 구현
