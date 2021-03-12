@@ -12,13 +12,13 @@ Role :family_man_man_boy_boy:
 |:--:|:--:|
 |**Back-End**|``Javascript``, ``Node.js``, ``Express.js``, ``GraphQL``,``Sequelize``,``MySQL``,``AWS``|
 
-*Basic
+### Basic
 - 전반적인 페이지 UI디자인
 
-*Server
+### Server
 - 
 
-*Deploy
+### Deploy
 - 게시판페이지 컴포넌트 제작
 - 작성 컴포넌트 제작
 - 게시글 작성기능 구현
@@ -35,8 +35,9 @@ Role :family_man_man_boy_boy:
 
 |POSITION 🏳️ |STACK 🏴‍☠️ |
 |:--:|:--:|
-|**Back-End**|``Express``, ``JWT``, ``MySQL``, ``Node.js``,``graphQl``,``AWS``|
+|**Back-End**|``Express.js``, ``JWT``, ``MySQL``, ``Node.js``,``GraphQL``,``AWS``|
 
+### Server
 - MySQL을 이용한 DB 설계 및 구축
 
 - Schema 도식화 및 설계
@@ -44,6 +45,8 @@ Role :family_man_man_boy_boy:
 - RESTful API 추가
  
 - graphql-Express 서버 설계
+
+### Deploy
 
 - S3, EC2, CloudFront, ELB, Route53, RDS 배포 (AWS)
 
