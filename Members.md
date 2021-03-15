@@ -76,35 +76,53 @@
  **UI & Wireframe 디자인 및 설계**
 
  **Landing Page**
+
     - section 2, 3 작업
+
     - 반응형 디자인 구현
 
  **Select Account Page**
+
     - 컴포넌트 작성
+
     - 가계 생성 기능 및 가계 생성 제한 기능 구현
+
     - 반응형 디자인 구현
 
  **Account Page**
+
     - 컴포넌트 작성
+
     - 출력 및 PDF 저장 기능 구현
+
     - 컨텐츠 수정 및 삭제 기능 구현
+
     - 유저 초대, 탈퇴 기능 구현
+
     - 가계 수정 및 삭제 기능 구현
+
     - 반응형 디자인 구현
 
  **HelpDesk Page**
+
     - 컴포넌트 작성
+
     - 이메일 전송 기능 구현
 
  **State management**
+
     - Redux 초기 셋팅 및 Saga 적용
+
     - Redux-persist를 통한 새로고침 및 재접속시 상태 유지 구현
+
     - Redux-Saga를 통한 상태 관리 및 비동기 처리
 
  **GraphQL과 RESTful API를 이용한 서버 통신**
 
  **Router**
+
     - React-router 적용
+
     - 각 페이지, 각 게시물 별 라우터 분기 처리
   
 
