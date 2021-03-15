@@ -71,7 +71,7 @@
 ![](https://img.shields.io/badge/Position-frontend-9cf?style=for-the-badge&logo=appveyor) 
 |POSITION 🚩 |STACK 🏁 |
 |:--:|:--:|
-|**Front-End**|``Typescript``, ``React.JS``, ``Redux``,`` Redux-Saga`` , ``GraphQL``, ``Sass``|
+|**Front-End**|``Typescript``, ``React.JS``, ``Redux``, ``Redux-Saga``, ``GraphQL``, ``Sass``|
 
  **UI & Wireframe 디자인 및 설계**
 
