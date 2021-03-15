@@ -1,27 +1,26 @@
 ## :desktop_computer: App View
 
 <details>
-<summary>기능</summary>
+<summary>:heavy_check_mark:Landing Page</summary>
  
-![]()
-![]()
-![]()
+![](https://ifh.cc/g/IRUBar.gif)
+
 </details>
 
 ***
 <details>
-<summary>Write Page</summary>
+<summary>:heavy_check_mark:Create AccountBook</summary>
  
-![]()
+![](https://ifh.cc/g/h5EDFV.gif)
 
 </details>
 
 ***
 
 <details>
-<summary>AccountBook Page</summary>
+<summary>Write AccountBook Page</summary>
  
-![]()
+![](https://ibb.co/MBV0c0X)
 
 </details>
 
