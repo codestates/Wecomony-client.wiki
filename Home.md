@@ -38,4 +38,4 @@
 ![](https://img.shields.io/badge/BACK-AWS-FF9900?style=for-the-badge&logo=Amazon)
 
 ### Stacks-Diagram
-![](https://ifh.cc/g/0mTWWn.jpg)
+![](https://ifh.cc/g/acIeaA.jpg)
