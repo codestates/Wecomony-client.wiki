@@ -18,23 +18,23 @@
 ***
 
 <details>
-<summary>Write AccountBook Page</summary>
+<summary>:heavy_check_mark:Write AccountBook Page</summary>
  
-![](https://ibb.co/MBV0c0X)
+![가계부 작성](https://user-images.githubusercontent.com/70804929/111176801-fdb1dc00-85ec-11eb-8ee0-16238d2cdf4c.gif)
 
 </details>
 
 ***
 <details>
-<summary>Question Page</summary>
+<summary>:heavy_check_mark:Print Page</summary>
  
-![]()
+![출력 및 저장](https://user-images.githubusercontent.com/70804929/111176998-2cc84d80-85ed-11eb-853c-fe589b083d5d.gif)
 
 </details>
 
 ***
 <details>
-<summary>Application Page</summary>
+<summary>:heavy_check_mark:Application Page</summary>
  
 ![](https://ifh.cc/g/bcMd5G.jpg)
 ![](https://ifh.cc/g/qZRNR0.jpg)
