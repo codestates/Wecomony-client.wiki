@@ -73,24 +73,21 @@
 |:--:|:--:|
 |**Front-End**|``Typescript``, ``React.JS``, ``Redux``, ``Redux-Saga``, ``GraphQL``, ``Sass``|
 
- **UI & Wireframe 디자인 및 설계**
+ ### UI & Wireframe 디자인 및 설계
 
- **Landing Page**
-
+ ### Landing Page
     - section 2, 3 작업
 
     - 반응형 디자인 구현
 
- **Select Account Page**
-
+ ### Select Account Page
     - 컴포넌트 작성
 
     - 가계 생성 기능 및 가계 생성 제한 기능 구현
 
     - 반응형 디자인 구현
 
- **Account Page**
-
+ ### Account Page
     - 컴포넌트 작성
 
     - 출력 및 PDF 저장 기능 구현
@@ -103,13 +100,12 @@
 
     - 반응형 디자인 구현
 
- **HelpDesk Page**
-
+ ### HelpDesk Page
     - 컴포넌트 작성
 
     - 이메일 전송 기능 구현
 
- **State management**
+ ### State management
 
     - Redux 초기 셋팅 및 Saga 적용
 
@@ -117,13 +113,13 @@
 
     - Redux-Saga를 통한 상태 관리 및 비동기 처리
 
- **Router**
+ ### Router
 
     - React-router 적용
 
     - 각 페이지, 각 게시물 별 라우터 분기 처리
   
- **GraphQL과 RESTful API를 이용한 서버 통신**
+ ### GraphQL과 RESTful API를 이용한 서버 통신
 
 </details>
 <details>
