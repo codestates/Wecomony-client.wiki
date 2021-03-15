@@ -25,6 +25,15 @@
 </details>
 
 ***
+
+<details>
+<summary>:heavy_check_mark:Change Content Page</summary>
+ 
+![가계부 내용 수정](https://user-images.githubusercontent.com/70804929/111177198-5aad9200-85ed-11eb-9aaa-baa9f15cb1c9.gif)
+
+</details>
+
+***
 <details>
 <summary>:heavy_check_mark:Print Page</summary>
  
