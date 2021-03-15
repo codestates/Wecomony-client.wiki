@@ -117,14 +117,13 @@
 
     - Redux-Saga를 통한 상태 관리 및 비동기 처리
 
- **GraphQL과 RESTful API를 이용한 서버 통신**
-
  **Router**
 
     - React-router 적용
 
     - 각 페이지, 각 게시물 별 라우터 분기 처리
   
+ **GraphQL과 RESTful API를 이용한 서버 통신**
 
 </details>
 <details>
