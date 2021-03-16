@@ -37,11 +37,4 @@
 - 변수같은 3단어 넘어가지 말것!
 - CamelCase사용하기!
 
-***
-### 6. Commit Message
-- Fix: 수정사항 [Fix]
-- Add: 추가한 내용 [Add]
-- Delete: 지운 내용 [Delete]
-- Query: 의논하고 싶은 내용 [Query]
-
 
