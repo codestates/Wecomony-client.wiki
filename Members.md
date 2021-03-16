@@ -76,11 +76,13 @@
  ### UI & Wireframe 디자인 및 설계
 
  ### Landing Page
+
 - section 2, 3 작업
 
 - 반응형 디자인 구현
 
  ### Select Account Page
+
 - 컴포넌트 작성
 
 - 가계 생성 기능 및 가계 생성 제한 기능 구현
@@ -88,6 +90,7 @@
 - 반응형 디자인 구현
 
  ### Account Page
+
 - 컴포넌트 작성
 
 - 출력 및 PDF 저장 기능 구현
@@ -133,23 +136,29 @@
 |:--:|:--:|
 |**Front-End**|``React``, ``React-Hooks``, ``Redux``, ``Module-CSS``|
 
--Main Page
-- 전반적인 CSS 디자인 구현
+### UI & Wireframe 디자인 및 설계
 
--Content Page (클라이언트)
-- 게시판페이지 컴포넌트 제작
+### Landing Page
 
-- 작성 컴포넌트 제작
+- section 4 작업
 
-- 게시글 작성 기능 구현
+- 반응형 디자인 구현
 
-- 전반적인 CSS 디자인 구현
+### Create Account Page
 
-- Redux 를 이용한 게시글 작성 상태 관리
+- GraphQL 을 이용한 가계부 목록 불러오기 및 정보 전송 구현
 
-- GraphQL 을 통한 데이터 송신 작업
+- 카테고리, 금액, 수입내용의 내용에 따른 유효성 검사 구현
 
--Nav
+- 반응형 디자인 구현
+
+### Account Page
+
+- 월 단위 가계 지출 내역을 그래프 형태로 보여주는 컴포넌트 구현 (애니메이션 포함)
+
+- GraphQL 을 이용한 데이터 송신 작업 구현
+
+### Nav
 
 - 메뉴바 및 사이드 바 기능 및 CSS 액션 구현
 
